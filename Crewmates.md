@@ -20,4 +20,4 @@ No relation. Wields a purple lightsaber because it looks cool.
 Has been told multiple times it's an Imposter, not a plague, but is taking no chances.
 
 ## Steve
-Not sure how they ended up in the wrong franchise..
+Banned from crafting after nearly mining his way out of the spaceship..
