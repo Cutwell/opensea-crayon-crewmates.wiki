@@ -14,7 +14,7 @@ Claims to be not be Red Alien, although no-one has seen them together at once..
 Claims to be new, will you be their buddy to show them the ropes?
 
 ## Wace Mindu
-No relation. Wields a purple lightsaber. because it looks cool.
+No relation. Wields a purple lightsaber because it looks cool.
 
 ## Plague Doc
 Has been told multiple times it's an Imposter, not a plague, but is taking no chances.
